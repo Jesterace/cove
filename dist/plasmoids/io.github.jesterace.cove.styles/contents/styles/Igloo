@@ -1,0 +1,114 @@
+# Igloo by Carlos Oliva G. <carlos.oliva@igloo.cl>
+
+toolbar:			raised gradient diagonal interlaced
+toolbar.color:			white
+toolbar.colorTo:		rgb:ae/ae/ae
+
+toolbar.button:			raised gradient diagonal
+toolbar.button.color:		rgb:ff/ff/ff
+toolbar.button.colorTo:		rgb:bf/bf/bf
+toolbar.button.picColor:	black
+
+toolbar.button.pressed:		sunken gradient diagonal interlaced
+toolbar.button.pressed.color:	rgb:59/59/59
+toolbar.button.pressed.colorTo:	rgb:d8/d8/d8
+
+toolbar.clock:			raised gradient diagonal interlaced
+toolbar.clock.color:		rgb:00/29/6b
+toolbar.clock.colorTo:		rgb:a5/db/ff
+toolbar.clock.textColor:	white
+
+toolbar.label:			raised gradient diagonal interlaced
+toolbar.label.color:		rgb:00/29/6b
+toolbar.label.colorTo:		rgb:a5/db/ff
+toolbar.label.textColor:	white
+
+toolbar.windowLabel:		sunken gradient diagonal bevel
+toolbar.windowLabel.color:	rgb:59/59/59
+toolbar.windowLabel.colorTo:	rgb:d8/d8/d8
+toolbar.windowLabel.textColor:	rgb:23/23/23
+
+toolbar.justify:		center
+
+
+menu.title:			raised gradient diagonal 
+menu.title.color:		rgb:00/29/6b
+menu.title.colorTo:		rgb:a5/db/ff
+menu.title.textColor:		white
+menu.title.justify:		left
+
+menu.frame:			raised gradient diagonal interlaced
+menu.frame.color:		white
+menu.frame.colorTo:		rgb:ae/ae/ae
+menu.frame.textColor:		rgb:46/46/46
+menu.frame.justify:		left
+
+menu.hilite:			flat horizontal gradient interlaced
+menu.hilite.color:		rgb:25/59/ad
+menu.hilite.colorTo:		rgb:4c/93/ff
+menu.hilite.textColor:		white
+
+menu.bullet:			circle
+menu.bullet.position:		right
+
+
+window.title.focus:		raised gradient diagonal
+window.title.focus.color:	white
+window.title.focus.colorTo:	rgb:ae/ae/ae
+window.title.unfocus:		raised vertical gradient interlaced
+window.title.unfocus.color:	rgb:bf/bf/bf
+window.title.unfocus.colorTo:	rgb:82/82/82
+
+window.label.focus:		raised gradient diagonal interlaced
+window.label.focus.color:	rgb:00/29/6b
+window.label.focus.colorTo:	rgb:a5/db/ff
+window.label.focus.textColor:	white
+window.label.unfocus:		sunken gradient diagonal bevel
+window.label.unfocus.color:	rgb:59/59/59
+window.label.unfocus.colorTo:	rgb:d8/d8/d8
+window.label.unfocus.textColor:	rgb:23/23/23
+
+window.button.focus:		raised gradient diagonal
+window.button.focus.color:	rgb:ff/ff/ff
+window.button.focus.colorTo:	rgb:bf/bf/bf
+window.button.focus.picColor:	black
+window.button.unfocus:		ParentRelative
+window.button.unfocus.picColor:	white
+window.button.pressed:		sunken gradient diagonal interlaced
+window.button.pressed.color:	rgb:59/59/59
+window.button.pressed.colorTo:	rgb:d8/d8/d8
+
+window.frame.focus:		raised gradient diagonal
+window.frame.focus.color:	white
+window.frame.focus.colorTo:	rgb:ae/ae/ae
+window.frame.unfocus:		sunken vertical gradient bevel
+window.frame.unfocus.color:	rgb:59/59/59
+window.frame.unfocus.colorTo:	rgb:82/82/82
+
+window.handle.focus:		raised gradient diagonal
+window.handle.focus.color:	white
+window.handle.focus.colorTo:	rgb:ae/ae/ae
+window.handle.unfocus:		raised vertical gradient interlaced
+window.handle.unfocus.color:	rgb:bf/bf/bf
+window.handle.unfocus.colorTo:	rgb:82/82/82
+
+window.grip.focus:		sunken gradient diagonal interlaced
+window.grip.focus.color:	rgb:1e/48/8c
+window.grip.focus.colorTo:	rgb:a5/db/ff
+
+window.grip.unfocus:		raised gradient diagonal interlaced
+window.grip.unfocus.color:	rgb:59/59/59
+window.grip.unfocus.colorTo:	rgb:d8/d8/d8
+
+window.justify:			center
+
+
+borderColor:			rgb:46/46/46
+
+bevelWidth:			3
+borderWidth:			2
+handleWidth:			5
+
+rootCommand:			bsetbg /usr/share/blackbox/backgrounds/Igloo.jpg
+
+*Font:	-*-lucida-bold-r-*-*-10-*-*-*-*-*-*-*

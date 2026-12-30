@@ -1,0 +1,152 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: blackbox-themes
+Comment:
+ This package is an aggregation of Blackbox window manager styles and
+ background images taken from a number of independent authors.  There is
+ no single upstream tarball and no single license: each theme carries its
+ own copyright holder and license, documented in the Files stanzas below.
+ .
+ The per-theme copyright and licensing information was established by
+ Andrew Moise while resolving Debian bug #308200, partly by direct
+ correspondence with the individual authors.  The full record, including
+ the permission obtained from each author, is archived at
+ https://bugs.debian.org/308200 .
+ .
+ Earlier versions of this package shipped further themes (Bombskew,
+ EonSilver, Nijikon, Nva91 and Void) whose licensing could not be
+ established; they were dropped in version 0.3.
+
+Files: BlackGold/*
+Copyright: 2005, wickedlester <wickedlester@cox.net>
+Comment:
+ Upstream was the Freshmeat project "blackgold"; that site is now defunct.
+License: GPL-2
+
+Files: BlueVision/*
+Copyright: 2005, Alexander Polakov <polachok@narod.ru>
+Comment:
+ Upstream was the Freshmeat project "bluevision"; that site is now defunct.
+ .
+ The author's terms were recorded as "BSD" without naming a variant.
+ BSD-3-clause is used here because it is the variant this package has
+ historically referred to via the Debian BSD license file.
+License: BSD-3-clause
+
+Files: Daurple/*
+Copyright: 2005, wickedlester <wickedlester@cox.net>
+Comment:
+ Upstream was the Freshmeat project "daurple"; that site is now defunct.
+License: GPL-2
+
+Files: Igloo/*
+Copyright: 2004, Carlos Oliva G. <carlos.oliva@igloo.cl>
+Comment:
+ No upstream location is known; the theme was supplied directly by its
+ author.
+License: Expat
+
+Files: Reaction/*
+Copyright: 2000, Youngjin Hahn <Youngjin.F.Hahn@williams.edu>
+Comment:
+ Upstream was the Freshmeat project "reaction"; that site is now defunct.
+License: Expat
+
+Files: RootBox/*
+Copyright: 2005, sysdaemon <sysdaemon@o2.pl>
+Comment:
+ Upstream was the Freshmeat project "rootbox"; that site is now defunct.
+ .
+ The style and the background image are both by the same author.  The
+ BSD terms were confirmed for the style; the background was shipped from
+ the same upstream project.
+License: BSD-3-clause
+
+Files: WhiteBox/*
+Copyright: 2003, Volkan Yazıcı <volkan.yazici@gmail.com>
+Comment:
+ Upstream was the Freshmeat project "whitebox"; that site is now defunct.
+License: Expat
+
+Files: debian/*
+Copyright: 2004-2006, Bruno Barrera C. <bruno@debian.org>
+           2011, Moritz Muehlenhoff <jmm@inutil.org>
+           2012-2019, Juhani Numminen <juhaninumminen0@gmail.com>
+           2024, Petter Reinholdtsen <pere@hungry.com>
+           2026, Alexandre Detiste <alexandre.detiste@gmail.com>
+Comment:
+ The original packaging was released under the GNU General Public
+ License without a stated version, referring to the versionless GPL
+ file in /usr/share/common-licenses.  It is documented here as GPL-2+.
+License: GPL-2+
+
+License: GPL-2
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 2 of the License.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 2 can be found in the file `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or (at
+ your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 2 can be found in the file `/usr/share/common-licenses/GPL-2'.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT.  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived from
+    this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+ PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

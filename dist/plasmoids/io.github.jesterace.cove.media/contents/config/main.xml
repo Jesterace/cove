@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- In the island -->
+    <entry name="showCover" type="Bool"><default>true</default></entry>
+    <entry name="showArtist" type="Bool"><default>true</default></entry>
+    <entry name="showProgress" type="Bool"><default>true</default></entry>
+    <entry name="showSkip" type="Bool"><default>true</default></entry>
+    <!-- Longest title in pixels -->
+    <entry name="titleWidth" type="Int"><default>180</default><min>80</min><max>400</max></entry>
+    <!-- Percent per step of the mouse wheel, 0: off -->
+    <entry name="scrollStep" type="Int"><default>5</default></entry>
+    <entry name="hideIdle" type="Bool"><default>true</default></entry>
+    <!-- Not in the settings window: whether the island is hidden now, and how the panel behaved before that -->
+    <entry name="tucked" type="Bool"><default>false</default></entry>
+    <entry name="shownMode" type="Int"><default>2</default></entry>
+  </group>
+</kcfg>

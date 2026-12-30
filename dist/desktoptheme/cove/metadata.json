@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "cove",
+    "Name": "Cove",
+    "Description": "Dark glass with curved edges",
+    "Version": "2.8",
+    "License": "GPL-3.0-or-later",
+    "Category": "",
+    "EnabledByDefault": true
+  },
+  "X-Plasma-API": "5.0"
+}

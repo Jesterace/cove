@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Id": "io.github.jesterace.cove.dock",
+    "Name": "Cove Dock",
+    "Description": "Hover zoom and launch bounce for the dock",
+    "Icon": "configure",
+    "Version": "2.8",
+    "License": "GPL-3.0-or-later",
+    "Category": "Windows and Tasks",
+    "Authors": [
+      {
+        "Name": "jesterace"
+      }
+    ]
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

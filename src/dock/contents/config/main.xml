@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- Pixels, and a number of times (0: until the app opens) -->
+    <entry name="iconSize" type="Int"><default>48</default></entry>
+    <!-- Not a setting: how much higher than the icons the bar was made -->
+    <entry name="barPadding" type="Int"><default>12</default></entry>
+    <entry name="hoverSize" type="Int"><default>76</default></entry>
+    <entry name="bounceHeight" type="Int"><default>28</default></entry>
+    <entry name="bounceCount" type="Int"><default>3</default></entry>
+    <entry name="accentColor" type="Color"><default>#3D8BFD</default></entry>
+  </group>
+</kcfg>

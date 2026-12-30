@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="city" type="String"><default></default></entry>
+    <!-- Private Google Calendar links, separated by spaces -->
+    <entry name="calendars" type="String"><default></default></entry>
+    <!-- In the island -->
+    <entry name="showDate" type="Bool"><default>true</default></entry>
+    <entry name="showWeather" type="Bool"><default>true</default></entry>
+    <entry name="showMusic" type="Bool"><default>true</default></entry>
+    <entry name="showNext" type="Bool"><default>true</default></entry>
+  </group>
+</kcfg>

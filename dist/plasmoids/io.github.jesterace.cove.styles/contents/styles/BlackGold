@@ -1,0 +1,100 @@
+# this is my first blackbox theme.
+# author: wickedlester wickedlester@cox.net
+# thanks to the *box community.
+
+#rootCommand: bsetroot -gradient diagonal -from rgb:33/33/33 -to rgb:00/00/00
+
+font: snap
+menu.frame.font: snap
+borderColor: #1D1C19
+borderWidth: 1
+marginWidth: 3
+menu.marginWidth: 3
+
+.button.pressed.appearance: flat solid 
+.button.pressed.backgroundColor: #272727
+.button.pressed.borderColor: #333333
+
+toolbar.alignment: center
+menu.title.alignment: center
+menu.frame.alignment: left
+window.alignment: center
+
+toolbar.appearance: raised bevel1 solid border
+toolbar.color: #272727
+toolbar.borderColor: #1D1C19
+toolbar.label.appearance: parentrelative
+toolbar.label.textColor: #CCCCCC
+toolbar.windowLabel.textColor: #CCCCCC
+toolbar.clock.appearance: parentrelative
+toolbar.windowLabel.appearance: parentrelative
+toolbar.textColor: #CCCCCC
+
+toolbar.button.appearance: raised solid border
+toolbar.button.foregroundColor: #FF9900
+toolbar.button.backgroundColor: #464646
+toolbar.button.borderColor: #1D1C19
+toolbar.font:	snap
+
+menu.title.appearance: raised bevel1 solid border
+menu.title.color: #272727
+menu.title.textColor: #FF9900
+menu.title.borderColor: #1D1C19
+menu.title.font:	snap
+
+menu.frame.appearance: raised bevel1 solid border
+menu.frame.color: #303030
+menu.frame.textColor: #CCCCCC
+menu.frame.foregroundColor: #CCCCCC
+menu.frame.disabledColor: #D0A700
+
+menu.active.appearance: raised bevel solid border
+menu.active.backgroundColor: #1D1C19
+menu.active.foregroundColor: #FF9900
+menu.active.textColor: #FF9900
+menu.active.borderColor: #000000
+
+slit.appearance: raised bevel1 solid border
+slit.color: #272727
+slit.marginWidth: 4
+slit.borderColor: #1D1C19
+slit.borderwidth: 0
+
+window.title.focus.appearance: raised  bevel1 solid border
+window.title.focus.color: #272727
+window.title.focus.borderColor: #1D1C19
+window.title.unfocus.appearance: raised  bevel1 solid border
+window.title.unfocus.color: #303030
+window.title.unfocus.borderColor: #1D1C19
+
+window.label.focus.appearance: flat solid
+window.label.focus.backgroundColor:	#272727
+window.label.focus.textColor: #FF9900
+window.label.unfocus.appearance: parentrelative
+window.label.unfocus.textColor: #CCCCCC
+window.label.marginWidth: 1
+window.button.focus.appearance: flat solid
+window.button.focus.foregroundColor: #FF9900
+window.button.focus.backgroundColor: #272727
+window.button.unfocus.appearance: flat solid
+window.button.unfocus.foregroundColor: #CCCCCC
+window.button.unfocus.backgroundColor: #303030
+
+
+window.handle.focus.appearance: raised bevel1 solid border
+window.handle.focus.color: #272727
+window.handle.focus.borderColor: #1D1C19
+window.handle.unfocus.appearance: raised bevel1 solid border
+window.handle.unfocus.color: #303030
+window.handle.unfocus.borderColor: #1D1C19
+window.handleHeight: 4
+
+window.grip.focus.appearance: raised bevel1 solid border
+window.grip.focus.color: #DD6900
+window.grip.focus.borderColor: #1D1C19
+window.grip.unfocus.appearance: raised bevel1 solid border
+window.grip.unfocus.color: #454648
+window.grip.unfocus.borderColor: #1D1C19
+
+window.font:	snap
+window.frame.borderWidth: 1

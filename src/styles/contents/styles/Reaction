@@ -1,0 +1,99 @@
+! Title:	Reaction
+! By:		artwiz
+! Email:	artwiz@mindspring.com
+! Comment:	Gee, I wonder where I got the title.
+
+
+
+toolbar:				flat solid
+  toolbar.color:			#383838
+
+toolbar.button:			 	parentrelative
+  toolbar.button.picColor:		#e0e0e0
+
+toolbar.button.pressed:			flat gradient diagonal interlaced
+  toolbar.button.pressed.color:		#404040
+  toolbar.button.pressed.colorTo:	#808080
+
+toolbar.clock:				flat gradient vertical
+  toolbar.clock.color:			#b0b0b0
+  toolbar.clock.colorTo:		#ffffff
+  toolbar.clock.textColor:		#000000
+
+toolbar.label:				flat gradient vertical
+  toolbar.label.color:			#b0b0b0
+  toolbar.label.colorTo:		#ffffff
+  toolbar.label.textColor:		#000000
+
+toolbar.windowLabel:			parentrelative
+  toolbar.windowLabel.textColor:	#e0e0e0
+
+
+
+menu.title:				flat solid
+  menu.title.color:			#383838
+  menu.title.textColor:			#e0e0e0
+
+menu.frame:				flat gradient diagonal interlaced
+  menu.frame.color:			#202020
+  menu.frame.colorTo:			#606060
+  menu.frame.textColor:			#a0a0a0
+
+menu.hilite:				flat gradient vertical
+  menu.hilite.color:			#b0b0b0
+  menu.hilite.colorTo:			#ffffff
+  menu.hilite.textColor:		#000000
+
+menu.bullet:				empty
+  menu.bullet.position:			right
+  
+
+
+window.title.focus:			flat solid
+  window.title.focus.color:		#383838
+window.title.unfocus:			flat solid
+  window.title.unfocus.color:		#383838
+
+window.label.focus:			flat gradient vertical
+  window.label.focus.color:		#a0a0a0
+  window.label.focus.colorTo:		#ffffff
+  window.label.focus.textColor:		#000000
+window.label.unfocus:			parentrelative
+  window.label.unfocus.textColor:	#808080
+
+window.button.focus:			parentrelative
+  window.button.focus.color:		#8090a0
+  window.butotn.focus.color:		#101820
+  window.button.focus.picColor:		#e0e0e0
+window.button.unfocus:			parentrelative
+  window.button.unfocus.picColor: 	#808080
+window.button.pressed:			flat gradient diagonal interlaced
+  window.button.pressed.color:		#404040
+  window.button.pressed.colorTo:	#808080
+
+window.handle.focus:			flat solid
+  window.handle.focus.color:		#383838
+window.handle.unfocus:			flat solid
+  window.handle.unfocus.color:		#383838
+
+window.grip.focus:			flat gradient vertical
+  window.grip.focus.color:		#b0b0b0
+  window.grip.focus.colorTo:		#ffffff
+window.grip.unfocus:			flat solid
+  window.grip.unfocus.color:		#383838
+
+
+
+borderColor:				#808080
+
+frameWidth:				0
+bevelWidth:				1
+borderWidth:				1
+handleWidth:				4
+
+*justify:				center
+
+
+
+rootCommand:	bsetbg /usr/share/blackbox/backgrounds/Reaction.png
+*Font:		snap

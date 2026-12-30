@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Id": "io.github.jesterace.cove.media",
+    "Name": "Cove Media",
+    "Description": "Cover, title and buttons of the media player",
+    "Icon": "applications-multimedia",
+    "Version": "2.8",
+    "License": "GPL-3.0-or-later",
+    "Category": "Windows and Tasks",
+    "Authors": [
+      {
+        "Name": "jesterace"
+      }
+    ]
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

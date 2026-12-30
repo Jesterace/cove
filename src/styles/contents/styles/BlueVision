@@ -1,0 +1,81 @@
+!  B L U E  V I S I O N
+!Written by polachok [polachok@narod.ru]
+!Based on ClearVision
+!For blackbox 0.70
+
+*button.pressed.appearance: flat solid
+*button.pressed.backgroundColor: white
+*button.appearance: parentrelative
+*button.foregroundColor: rgb:09/96/c4
+
+*backgroundColor: white
+color1: rgb:91/91/134
+color2: rgb:137/166/206
+
+*font: Sans-9
+
+borderColor: black
+borderWidth: 1
+marginWidth: 2
+
+menu.title.appearance: flat solid border
+menu.title.backgroundColor: rgb:00/96/c8
+menu.title.foregroundColor: white
+menu.title.textColor: white
+menu.title.alignment: center
+menu.title.font: Sans-9:style=Bold
+
+menu.frame.appearance: flat gradient border
+menu.frame.textColor: rgb:00/96/c8
+menu.frame.foregroundColor: black
+menu.frame.disabledColor: darkgrey
+menu.frame.alignment: left
+
+menu.active.appearance: flat solid border
+menu.active.backgroundColor: rgb:00/96/c8
+menu.active.foregroundColor: white
+menu.active.textColor: white
+
+
+slit.appearance: flat solid
+slit.backgroundColor: grey
+slit.marginWidth: 3
+
+toolbar.appearance: flat gradient border
+toolbar.alignment: center
+toolbar*textColor: rgb:00/96/c8
+toolbar.label.appearance: parentrelative
+toolbar.clock.appearance: parentrelative
+toolbar.windowLabel.appearance: parentrelative
+window.title.focus.appearance: flat gradient border
+window.title.focus.color1: rgb:00/96/c8
+window.title.focus.color2: rgb:00/96/c8
+!window.title.focus.color1: rgb:04/4d/78
+
+window.title.unfocus.appearance: flat gradient border
+window.title.unfocus.color1: rgb:04/4d/78
+window.title.unfocus.color2: rgb:04/4d/78
+
+window.label.focus.appearance: parentrelative
+window.label.focus.textColor: white
+window.label.unfocus.appearance: parentrelative
+window.label.unfocus.textColor: lightgrey
+window.label.marginWidth: 1
+
+window.button.focus.appearance: parentrelative
+window.button.focus.foregroundColor: white
+
+window.button.unfocus.appearance: parentrelative
+window.button.unfocus.foregroundColor: lightgrey
+
+window.handle.focus.appearance: flat solid border
+window.handle.unfocus.appearance: flat solid border
+
+window.grip.focus.appearance: flat solid border
+window.grip.focus.backgroundColor: rgb:00/96/c8
+window.grip.unfocus.appearance: flat solid border
+window.grip.unfocus.backgroundColor: rgb:04/4d/78
+
+window*alignment: center
+window.font:  Sans-9:style=Bold
+window.handleHeight: 7

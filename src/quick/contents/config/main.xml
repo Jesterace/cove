@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- In the bar -->
+    <entry name="barVolume" type="Bool"><default>true</default></entry>
+    <entry name="barBattery" type="Bool"><default>true</default></entry>
+    <entry name="barPercent" type="Bool"><default>true</default></entry>
+    <!-- Percent per step of the mouse wheel, 0: off -->
+    <entry name="scrollStep" type="Int"><default>5</default></entry>
+    <!-- In the popup -->
+    <entry name="wifi" type="Bool"><default>true</default></entry>
+    <entry name="bluetooth" type="Bool"><default>true</default></entry>
+    <entry name="focusMode" type="Bool"><default>true</default></entry>
+    <entry name="nightLight" type="Bool"><default>true</default></entry>
+    <entry name="volume" type="Bool"><default>true</default></entry>
+    <entry name="brightness" type="Bool"><default>true</default></entry>
+    <entry name="systemSettings" type="Bool"><default>true</default></entry>
+    <entry name="lock" type="Bool"><default>true</default></entry>
+    <entry name="sleep" type="Bool"><default>true</default></entry>
+    <entry name="power" type="Bool"><default>true</default></entry>
+  </group>
+</kcfg>

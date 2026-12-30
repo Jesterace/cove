@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Id": "io.github.jesterace.cove.styles",
+    "Name": "Cove Styles",
+    "Description": "Blackbox styles for the islands and the dock",
+    "Icon": "preferences-desktop-theme",
+    "Version": "2.8",
+    "License": "GPL-3.0-or-later",
+    "Category": "Windows and Tasks",
+    "Authors": [
+      {
+        "Name": "jesterace"
+      }
+    ]
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,118 @@
+! style here:
+style.name: BlackBox X
+style.author: Jesterace
+style.date: Sat Jul 12 2003
+style.credits: 
+style.comments: Version 3
+
+! toolbar here:
+toolbar: raised bevel1 gradient vertical 
+toolbar.color: #FFFFFF
+toolbar.colorTo: #B2B2B4
+toolbar.button: raised bevel1 gradient diagonal 
+toolbar.button.color: #FAFAFA
+toolbar.button.colorTo: #CCCCCC
+toolbar.button.picColor: #000000
+toolbar.button.pressed: sunken bevel1 gradient diagonal interlaced
+toolbar.button.pressed.color: #545454
+toolbar.button.pressed.colorTo: #E1E1E1
+toolbar.button.pressed.picColor: #000000
+toolbar.label: sunken bevel1 gradient diagonal interlaced
+toolbar.label.color: #202957
+toolbar.label.colorTo: #98A2D3
+toolbar.label.textColor: #FFFFFF
+toolbar.windowLabel: sunken bevel1 gradient diagonal interlaced
+toolbar.windowLabel.color: #202957
+toolbar.windowLabel.colorTo: #98A2D3
+toolbar.windowLabel.textColor: #FFFFFF
+toolbar.clock: sunken bevel1 gradient diagonal interlaced
+toolbar.clock.color: #202957
+toolbar.clock.colorTo: #98A2D3
+toolbar.clock.textColor: #FFFFFF
+toolBar.textcolor: #000000
+
+! menu here:
+menu.title: raised bevel1 gradient diagonal 
+menu.title.color: #202957
+menu.title.colorTo: #98A2D3
+menu.title.textColor: #000000
+menu.frame: raised bevel1 gradient diagonal 
+menu.frame.color: #FFFFFF
+menu.frame.colorTo: #B2B2B4
+menu.frame.textColor: #000000
+menu.frame.disableColor: #000000
+menu.hilite: raised bevel1 gradient diagonal interlaced
+menu.hilite.color: #202957
+menu.hilite.colorTo: #98A2D3
+menu.hilite.textColor: #000000
+menu.bullet: circle
+menu.bullet.position: right
+
+! window here:
+window.title.focus: raised bevel1 gradient vertical 
+window.title.focus.color: #FFFFFF
+window.title.focus.colorTo: #B2B2B4
+window.title.unfocus: raised bevel1 gradient vertical 
+window.title.unfocus.color: #FFFFFF
+window.title.unfocus.colorTo: #B2B2B4
+window.label.focus: sunken bevel1 gradient diagonal interlaced
+window.label.focus.color: #202957
+window.label.focus.colorTo: #98A2D3
+window.label.focus.textColor: #FFFFFF
+window.label.unfocus: sunken bevel1 gradient diagonal interlaced
+window.label.unfocus.color: #333333
+window.label.unfocus.colorTo: #CECCCC
+window.label.unfocus.textColor: #FFFFFF
+window.handle.focus: raised bevel1 gradient vertical 
+window.handle.focus.color: #FFFFFF
+window.handle.focus.colorTo: #B2B2B4
+window.handle.unfocus: raised bevel1 gradient vertical 
+window.handle.unfocus.color: #FFFFFF
+window.handle.unfocus.colorTo: #B2B2B4
+window.grip.focus: raised bevel1 gradient diagonal interlaced
+window.grip.focus.color: #202957
+window.grip.focus.colorTo: #98A2D3
+window.grip.unfocus: raised bevel1 gradient diagonal interlaced
+window.grip.unfocus.color: #333333
+window.grip.unfocus.colorTo: #CECCCC
+window.button.focus: raised bevel1 gradient diagonal 
+window.button.focus.color: #FFFFFF
+window.button.focus.colorTo: #B2B2B4
+window.button.focus.picColor: #000000
+window.button.unfocus: raised bevel1 gradient diagonal 
+window.button.unfocus.color: #FFFFFF
+window.button.unfocus.colorTo: #B2B2B4
+window.button.unfocus.picColor: #000000
+window.button.pressed: sunken bevel1 gradient diagonal 
+window.button.pressed.color: #FFFFFF
+window.button.pressed.colorTo: #B2B2B4
+window.button.pressed.picColor: #000000
+window.frame.focusColor: #3E3B3B
+window.frame.unfocusColor: #3E3B3B
+
+! slit here:
+slit: bevel1 solid 
+slit.color: #000000
+slit.colorTo: #000000
+
+! Fonts here:
+toolbar.font: snap
+toolbar.justify: center
+menu.title.font: snap
+menu.title.justify: center
+menu.frame.font: snap
+menu.frame.justify: left
+window.font: snap
+window.justify: center
+menuFont: snap
+titleFont: snap
+*font: snap
+
+! Misc here:
+borderColor: #3E3B3B
+bevelWidth: 2
+borderWidth: 1
+frameWidth: 0
+handleWidth: 5
+rootCommand: bsetroot -gradient horizontalinterlaced -from #202957 -to #98A2D3
+

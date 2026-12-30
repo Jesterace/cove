@@ -1,0 +1,103 @@
+! Title   : WhiteBox
+! By      : Volkan YAZICI
+! Email   : volkany@celiknet.com
+! Comment : Fonts are (as you could see) belong to Artwiz.
+!           (A little) inspired from MyBox style.
+!	    All of the graphics are made with using The Gimp by me.
+
+toolbar: raised vertical gradient
+  toolbar.color: #a2a2a2
+  toolbar.colorTo: #c2c2c2
+
+toolbar.button: flat vertical gradient
+  toolbar.button.color: #a2a2a2
+  toolbar.button.colorTo: #c2c2c2
+  toolbar.button.picColor: #8e8e90
+
+toolbar.button.pressed: sunken gradient diagonal
+  toolbar.button.pressed.color: #c2c2c2
+  toolbar.button.pressed.colorTo: #a2a2a2
+  toolbar.button.pressed.picColor: #c2c2c2
+
+toolbar.clock: parentrelative
+  toolbar.clock.textColor: #43484c
+
+toolbar.label: parentrelative
+  toolbar.label.textColor: #43484c
+
+toolbar.windowLabel: flat gradient vertical
+  toolbar.windowLabel.color: #a2a2a2
+  toolbar.windowLabel.colorTo: #c2c2c2
+  toolbar.windowLabel.textColor: #43484c
+  toolbar*justify: center
+
+menu.title: raised gradient diagonal
+  menu.title.color: #43484c
+  menu.title.colorTo: #a2a2a2
+  menu.title.textColor:	#c2c2c2
+
+menu.frame: sunken gradient crossdiagonal
+  menu.frame.color: #43484c
+  menu.frame.colorTo: #899296
+  menu.frame.textColor:	#919698
+
+menu.hilite: gradient diagonal
+  menu.hilite.color: #81878a
+  menu.hilite.colorTo: #43484c
+  menu.hilite.textColor: #c2c2c2
+
+menu.bullet: empty
+
+window.title.focus: raised gradient vertical
+  window.title.focus.color: #43484c
+  window.title.focus.colorTo: #899296
+window.title.unfocus: raised gradient vertical
+  window.title.unfocus.color: #43484c
+  window.title.unfocus.colorTo:	#899296
+
+window.label.focus: flat vertical gradient
+  window.label.focus.color: #43484c
+  window.label.focus.colorTo: #a2a2a2
+  window.label.focus.textColor: #c2c2c2
+window.label.unfocus: flat vertical gradient
+  window.label.unfocus.color: #43484c
+  window.label.unfocus.colorTo: #a2a2a2
+  window.label.unfocus.textColor: #899296
+
+window.button.focus: flat vertical gradient
+  window.button.focus.color: #43484c
+  window.button.focus.colorTo: #a2a2a2
+  window.button.focus.picColor:	#c2c2c2
+window.button.unfocus: flat vertical gradient
+  window.button.unfocus.color: #43484c
+  window.button.unfocus.colorTo: #a2a2a2
+  window.button.unfocus.picColor: #899296
+window.button.pressed: sunken gradient diagonal
+  window.button.pressed.color: #a2a2a2
+  window.button.pressed.colorTo: #919698
+
+window.handle.focus: flat vertical gradient
+  window.handle.focus.color: #c2c2c2
+  window.handle.focus.colorTo: #43484c
+window.handle.unfocus: flat vertical gradient
+  window.handle.unfocus.color: #a2a2a2
+  window.handle.unfocus.colorTo: #899296
+
+window.grip.focus: sunken gradient crossdiagonal
+  window.grip.focus.color: #43484c
+  window.grip.focus.colorTo: #a2a2a2
+window.grip.unfocus: sunken gradient crossdiagonal
+  window.grip.unfocus.color: #43484c
+  window.grip.unfocus.colorTo: #a2a2a2
+
+borderColor: #43484c
+
+frameWidth: 0
+bevelWidth: 1
+borderWidth: 1
+handleWidth: 3
+
+*justify: right
+
+rootCommand: bsetbg /usr/share/blackbox/backgrounds/WhiteBox.png
+*Font: -artwiz-snap-medium-r-normal-*-10-100-75-75-p-90-iso646.1991-irv
